@@ -1,0 +1,43 @@
+[
+  {
+    "Name": "gb-start-manual",
+    "Type": "ON_DEMAND",
+    "Action": "google-books-incremental-bronze-crawler"
+  },
+  {
+    "Name": "gb-bronze-crawler-success",
+    "Type": "CONDITIONAL",
+    "Watch": "google-books-incremental-bronze-crawler",
+    "State": "SUCCEEDED",
+    "Action": "google-books-bronze-to-silver-incremental"
+  },
+  {
+    "Name": "gb-bronze-silver-success",
+    "Type": "CONDITIONAL",
+    "Watch": "google-books-bronze-to-silver-incremental",
+    "State": "SUCCEEDED",
+    "Action": "google-books-incremental-silver-crawler"
+  },
+  {
+    "Name": "gb-silver-crawler-success",
+    "Type": "CONDITIONAL",
+    "Watch": "google-books-incremental-silver-crawler",
+    "State": "SUCCEEDED",
+    "Action": "google-books-silver-to-gold-incremental"
+  },
+  {
+    "Name": "gb-silver-gold-success",
+    "Type": "CONDITIONAL",
+    "Watch": "google-books-silver-to-gold-incremental",
+    "State": "SUCCEEDED",
+    "Action": "google-books-incremental-gold-crawler"
+  },
+  {
+    "Name": "gb-start-eventbridge",
+    "Type": "EVENT",
+    "BatchSize": 1,
+    "BatchWindow": 60,
+    "Action": "google-books-incremental-bronze-crawler",
+    "Note": "Replace manual root after its test"
+  }
+]

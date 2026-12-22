@@ -1,0 +1,22 @@
+{
+  "source": [
+    "aws.s3"
+  ],
+  "detail-type": [
+    "Object Created"
+  ],
+  "detail": {
+    "bucket": {
+      "name": [
+        "YOUR_BUCKET_NAME"
+      ]
+    },
+    "object": {
+      "key": [
+        {
+          "wildcard": "bronze/google_books/ingestion_date=*/books.json"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "scheduler.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "YOUR_ACCOUNT_ID"
+        },
+        "ArnEquals": {
+          "aws:SourceArn": "arn:aws:scheduler:ap-south-1:YOUR_ACCOUNT_ID:schedule-group/default"
+        }
+      }
+    }
+  ]
+}

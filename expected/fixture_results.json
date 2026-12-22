@@ -1,0 +1,48 @@
+{
+  "note": "Synthetic QA fixture only, not measured API data.",
+  "daily": [
+    {
+      "ingestion_date": "2026-12-22",
+      "input_records": 5,
+      "invalid_records": 1,
+      "duplicates_within_batch": 1,
+      "duplicates_against_silver": 0,
+      "new_books": 3,
+      "book_authors": 4,
+      "book_categories": 4,
+      "total_duplicates": 1,
+      "cumulative_books": 3
+    },
+    {
+      "ingestion_date": "2026-12-23",
+      "input_records": 3,
+      "invalid_records": 0,
+      "duplicates_within_batch": 0,
+      "duplicates_against_silver": 1,
+      "new_books": 2,
+      "book_authors": 2,
+      "book_categories": 3,
+      "total_duplicates": 1,
+      "cumulative_books": 5
+    },
+    {
+      "ingestion_date": "2026-12-24",
+      "input_records": 3,
+      "invalid_records": 0,
+      "duplicates_within_batch": 0,
+      "duplicates_against_silver": 2,
+      "new_books": 1,
+      "book_authors": 1,
+      "book_categories": 1,
+      "total_duplicates": 2,
+      "cumulative_books": 6
+    }
+  ],
+  "total_books": 6,
+  "total_author_rows": 7,
+  "total_category_rows": 8,
+  "total_authors": 3,
+  "total_categories": 3,
+  "total_publishers": 1,
+  "total_ratings_count": 30
+}

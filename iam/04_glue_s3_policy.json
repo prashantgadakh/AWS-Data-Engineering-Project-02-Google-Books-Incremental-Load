@@ -1,0 +1,50 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "s3:ListBucket",
+        "s3:GetBucketLocation",
+        "s3:ListBucketMultipartUploads"
+      ],
+      "Resource": "arn:aws:s3:::YOUR_BUCKET_NAME"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": [
+        "arn:aws:s3:::YOUR_BUCKET_NAME/bronze/google_books/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/silver/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/gold/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/checkpoints/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/rejected/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/scripts/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/temp/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/spark-logs/*"
+      ]
+    },
+    {
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject",
+        "s3:DeleteObject",
+        "s3:AbortMultipartUpload",
+        "s3:ListMultipartUploadParts"
+      ],
+      "Resource": [
+        "arn:aws:s3:::YOUR_BUCKET_NAME/silver/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/gold/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/rejected/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/scripts/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/temp/*",
+        "arn:aws:s3:::YOUR_BUCKET_NAME/spark-logs/*"
+      ]
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::YOUR_BUCKET_NAME/checkpoints/bronze_to_silver/*"
+    }
+  ]
+}

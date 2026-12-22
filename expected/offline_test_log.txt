@@ -1,0 +1,12 @@
+test_lambda_mock (__main__.ProjectTests.test_lambda_mock) ... ok
+test_reference_fixture (__main__.ProjectTests.test_reference_fixture) ... ok
+test_syntax_and_json (__main__.ProjectTests.test_syntax_and_json) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.030s
+
+OK
+{"status": "INGESTED", "key": "bronze/google_books/ingestion_date=2026-12-22/books.json", "ingestion_date": "2026-12-22", "start_index": 0, "records": 1}
+{"status": "INGESTED", "key": "bronze/google_books/ingestion_date=2026-12-23/books.json", "ingestion_date": "2026-12-23", "start_index": 20, "records": 1}
+{"status": "INGESTED", "key": "bronze/google_books/ingestion_date=2026-12-24/books.json", "ingestion_date": "2026-12-24", "start_index": 40, "records": 1}
+Already exists: bronze/google_books/ingestion_date=2026-12-24/books.json

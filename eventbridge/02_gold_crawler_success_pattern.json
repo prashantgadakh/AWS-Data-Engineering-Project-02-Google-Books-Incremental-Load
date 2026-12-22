@@ -1,0 +1,16 @@
+{
+  "source": [
+    "aws.glue"
+  ],
+  "detail-type": [
+    "Glue Crawler State Change"
+  ],
+  "detail": {
+    "crawlerName": [
+      "google-books-incremental-gold-crawler"
+    ],
+    "state": [
+      "Succeeded"
+    ]
+  }
+}

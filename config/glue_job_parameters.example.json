@@ -1,0 +1,5 @@
+{
+  "--BUCKET_NAME": "YOUR_BUCKET_NAME",
+  "--TempDir": "s3://YOUR_BUCKET_NAME/temp/",
+  "--job-bookmark-option": "job-bookmark-disable"
+}

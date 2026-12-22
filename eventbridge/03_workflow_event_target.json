@@ -1,0 +1,7 @@
+[
+  {
+    "Id": "GlueWorkflow",
+    "Arn": "arn:aws:glue:ap-south-1:YOUR_ACCOUNT_ID:workflow/google-books-incremental-workflow",
+    "RoleArn": "arn:aws:iam::YOUR_ACCOUNT_ID:role/GoogleBooksEventBridgeGlueRole"
+  }
+]

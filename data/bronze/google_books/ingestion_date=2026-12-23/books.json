@@ -1,0 +1,87 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "demo-b",
+      "volumeInfo": {
+        "title": "Working with Data",
+        "authors": [
+          "Asha Rao",
+          "Dev Patel"
+        ],
+        "categories": [
+          "Data",
+          "Programming"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "demo-d",
+      "volumeInfo": {
+        "title": "Cloud Data Basics",
+        "authors": [
+          "Uma Shah"
+        ],
+        "categories": [
+          "Cloud",
+          "Data"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "demo-e",
+      "volumeInfo": {
+        "title": "Analytics Essentials",
+        "authors": [
+          "Uma Shah"
+        ],
+        "categories": [
+          "Data"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    }
+  ]
+}

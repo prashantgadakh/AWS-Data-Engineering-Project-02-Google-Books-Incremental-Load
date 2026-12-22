@@ -1,0 +1,136 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 5,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "demo-a",
+      "volumeInfo": {
+        "title": "Python Foundations",
+        "authors": [
+          "Asha Rao"
+        ],
+        "categories": [
+          "Programming"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "demo-b",
+      "volumeInfo": {
+        "title": "Working with Data",
+        "authors": [
+          "Asha Rao",
+          "Dev Patel"
+        ],
+        "categories": [
+          "Data",
+          "Programming"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "demo-b",
+      "volumeInfo": {
+        "title": "Working with Data",
+        "authors": [
+          "Asha Rao",
+          "Dev Patel"
+        ],
+        "categories": [
+          "Data",
+          "Programming"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "demo-c",
+      "volumeInfo": {
+        "title": "Practical SQL",
+        "authors": [
+          "Dev Patel"
+        ],
+        "categories": [
+          "Data"
+        ],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "",
+      "volumeInfo": {
+        "title": "Invalid sample",
+        "authors": [],
+        "categories": [],
+        "publisher": "Sample Press",
+        "publishedDate": "2025",
+        "pageCount": 200,
+        "language": "en",
+        "averageRating": 4.0,
+        "ratingsCount": 5
+      },
+      "saleInfo": {
+        "saleability": "FOR_SALE",
+        "listPrice": {
+          "amount": 250.0,
+          "currencyCode": "INR"
+        }
+      }
+    }
+  ]
+}
